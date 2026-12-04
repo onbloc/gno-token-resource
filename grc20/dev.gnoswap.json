@@ -30,7 +30,7 @@
     }
   },
   {
-    "name": "wrapped GNOT",
+    "name": "wGNOT",
     "token_path": "gno.land/r/gnoland/wugnot.wugnot",
     "pkg_path": "gno.land/r/gnoland/wugnot",
     "symbol": "wugnot",
@@ -177,6 +177,23 @@
           "args": ["$from", "$to", "$amount"]
         }
       }
+    }
+  },
+  {
+    "name": "xGNS",
+    "token_path": "gno.land/r/gnoswap/gov/xgns.xGNS",
+    "pkg_path": "gno.land/r/gnoswap/gov/xgns",
+    "symbol": "xGNS",
+    "decimals": 6,
+    "chain_id": "dev.gnoswap",
+    "description": "xGNS is a non-transferable governance token issued 1:1 for GNS staked on dev.gnoswap. This token is for testing only and has no actual value.",
+    "website_url": "https://beta.gnoswap.io",
+    "twitter_url": "https://x.com/gnoswaplabs",
+    "discord_url": "https://discord.com/invite/u4bdGHStb2",
+    "docs_url": "https://docs.gnoswap.io",
+    "image": "/grc20/images/gno_land_r_gnoswap_gov_xgns.svg",
+    "routes": {
+      "funcs": {}
     }
   },
   {
