@@ -30,7 +30,7 @@
     }
   },
   {
-    "name": "wrapped GNOT",
+    "name": "wGNOT",
     "token_path": "gno.land/r/gnoland/wugnot.wugnot",
     "pkg_path": "gno.land/r/gnoland/wugnot",
     "symbol": "wugnot",
