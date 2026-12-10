@@ -75,5 +75,35 @@
     "routes": {
       "funcs": {}
     }
+  },
+  {
+    "name": "Brick",
+    "token_path": "gno.land/r/nym-bobkit001/bricks/v0.BRICK",
+    "pkg_path": "gno.land/r/nym-bobkit001/bricks/v0",
+    "symbol": "BRICK",
+    "decimals": 6,
+    "chain_id": "onyx-1",
+    "description": "BRICK is a free test token on onyx-1. Anyone can claim 100 BRICK every hour and send it to others. Its realm page is drawn on chain with Bob, a UI kit for gno.land realm pages.",
+    "website_url": "https://onyx.testnets.gno.land/r/nym-bobkit001/bricks/v0",
+    "twitter_url": "",
+    "discord_url": "",
+    "docs_url": "https://github.com/gnopulse/bob",
+    "image": "/grc20/images/gno_land_r_nym-bobkit001_bricks_v0.svg",
+    "routes": {
+      "funcs": {
+        "transfer": {
+          "name": "Transfer",
+          "args": ["$to", "$amount"]
+        },
+        "approve": {
+          "name": "Approve",
+          "args": ["$spender", "$amount"]
+        },
+        "transfer_from": {
+          "name": "TransferFrom",
+          "args": ["$from", "$to", "$amount"]
+        }
+      }
+    }
   }
 ]
