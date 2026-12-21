@@ -225,5 +225,65 @@
         }
       }
     }
+  },
+  {
+    "name": "Akkadia Beta Token",
+    "token_path": "gno.land/r/akkadia/beta/abt.ABT",
+    "pkg_path": "gno.land/r/akkadia/beta/abt",
+    "symbol": "ABT",
+    "decimals": 6,
+    "chain_id": "gnoland-1",
+    "description": "Akkadia Beta Token (ABT) is a GRC20 reward token for Akkadia, a voxel sandbox game on Gno.land. Players earn ABT by completing milestone quests and can spend it on Pioneer and Blackiron Wanderer gear in the Akkadia Collection.",
+    "website_url": "https://akkadia.land",
+    "twitter_url": "https://x.com/_akkadia",
+    "discord_url": "",
+    "docs_url": "https://docs.akkadia.land/en/",
+    "image": "/grc20/images/abt.svg",
+    "routes": {
+      "funcs": {
+        "transfer": {
+          "name": "Transfer",
+          "args": ["$to", "$amount"]
+        },
+        "approve": {
+          "name": "Approve",
+          "args": ["$spender", "$amount"]
+        },
+        "transfer_from": {
+          "name": "TransferFrom",
+          "args": ["$from", "$to", "$amount"]
+        }
+      }
+    }
+  },
+  {
+    "name": "Moonsilver Mark",
+    "token_path": "gno.land/r/akkadia/beta/msm.MSM",
+    "pkg_path": "gno.land/r/akkadia/beta/msm",
+    "symbol": "MSM",
+    "decimals": 6,
+    "chain_id": "gnoland-1",
+    "description": "Moonsilver Mark (MSM) is a GRC20 token that Akkadia players earn by fighting the Aeralis Watchtower or placing in the top two in Battle Royale. Players can spend MSM on Full Moon and Moondew armor in the Akkadia Collection.",
+    "website_url": "https://akkadia.land",
+    "twitter_url": "https://x.com/_akkadia",
+    "discord_url": "",
+    "docs_url": "https://docs.akkadia.land/en/",
+    "image": "/grc20/images/msm.svg",
+    "routes": {
+      "funcs": {
+        "transfer": {
+          "name": "Transfer",
+          "args": ["$to", "$amount"]
+        },
+        "approve": {
+          "name": "Approve",
+          "args": ["$spender", "$amount"]
+        },
+        "transfer_from": {
+          "name": "TransferFrom",
+          "args": ["$from", "$to", "$amount"]
+        }
+      }
+    }
   }
 ]
