@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="-6 -6 1266 1266">
+  <title>ABT — Akkadia Beta Token</title>
+  <defs>
+    <linearGradient id="abt-edge" x2=".84" y2="1">
+      <stop stop-color="#885d1a"/>
+      <stop offset=".49" stop-color="#53370e"/>
+      <stop offset="1" stop-color="#271704"/>
+    </linearGradient>
+    <linearGradient id="abt-bronze" x2=".88" y2=".67">
+      <stop stop-color="#ad8948"/>
+      <stop offset=".65" stop-color="#61491e"/>
+      <stop offset="1" stop-color="#433213"/>
+    </linearGradient>
+    <linearGradient id="abt-gold" x1=".04" y1=".23" x2=".93" y2=".88">
+      <stop stop-color="#ffe997"/>
+      <stop offset=".23" stop-color="#eacc74"/>
+      <stop offset=".7" stop-color="#b79444"/>
+      <stop offset="1" stop-color="#866530"/>
+    </linearGradient>
+    <linearGradient id="abt-glint" x2=".9" y2=".48">
+      <stop stop-color="#fff9bd"/>
+      <stop offset=".48" stop-color="#fff9b7"/>
+      <stop offset="1" stop-color="#ffde7c"/>
+    </linearGradient>
+    <linearGradient id="abt-emerald" x1=".04" y1=".18" x2=".86" y2=".95">
+      <stop stop-color="#116444"/>
+      <stop offset=".45" stop-color="#014530"/>
+      <stop offset="1" stop-color="#003222"/>
+    </linearGradient>
+    <linearGradient id="abt-reflection" x2=".78" y2="1">
+      <stop stop-color="#4fab79"/>
+      <stop offset=".6" stop-color="#26865c"/>
+      <stop offset="1" stop-color="#126344"/>
+    </linearGradient>
+    <linearGradient id="abt-face" gradientUnits="userSpaceOnUse" x1="380" y1="363" x2="848" y2="875">
+      <stop stop-color="#fff1b8"/>
+      <stop offset=".36" stop-color="#f5e5ae"/>
+      <stop offset="1" stop-color="#ddca96"/>
+    </linearGradient>
+    <linearGradient id="abt-bevel" x2=".48" y2="1">
+      <stop stop-color="#c6ae70"/>
+      <stop offset="1" stop-color="#877344"/>
+    </linearGradient>
+    <linearGradient id="abt-light" x2=".14" y2="1">
+      <stop stop-color="#fffbc7"/>
+      <stop offset="1" stop-color="#ffe6a0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Gold setting -->
+  <path fill="url(#abt-edge)" d="M413 80H841L1171 410V829L855 1171H387L82 829V410Z"/>
+  <path fill="url(#abt-bronze)" d="M416 89H838L1162 412V826L854 1162H389L91 826V412Z"/>
+  <path fill="url(#abt-glint)" d="M91 412L416 89L438 115L126 424Z"/>
+  <path fill="#fce48e" d="M416 89H838L817 115H438Z"/>
+  <path fill="#c5a053" d="M838 89L1162 412L1126 424L817 115Z"/>
+  <path fill="#5d451e" d="M1162 412V826L1126 810V424Z"/>
+  <path fill="#463412" d="M854 1162H389L402 1112H839Z"/>
+  <path fill="#785824" d="M389 1162L91 826L126 810L402 1112Z"/>
+  <path fill="#f1cf72" d="M91 826V412L126 424V810Z"/>
+  <path fill="#ffe390" d="M91 412L126 424V573L91 548Z"/>
+  <path fill="url(#abt-gold)" d="M438 115H817L1126 424V810L839 1112H402L126 810V424Z"/>
+  <path fill="#ceac59" d="M438 115H817L806 174H447Z"/>
+  <path fill="#967238" d="M817 115L1126 424L1073 440L806 174Z"/>
+  <path fill="#886731" d="M1126 424V810L1073 789V440Z"/>
+  <path fill="#886730" d="M839 1112H402L427 1048H815Z"/>
+  <path fill="#b18c43" d="M402 1112L126 810L180 789L427 1048Z"/>
+  <path fill="#caa758" d="M126 810V424L180 440V789Z"/>
+  <path fill="#503c16" d="M447 174H806L1073 440V789L815 1048H427L180 789V440Z"/>
+  <path fill="url(#abt-glint)" d="M1073 440V789L815 1048H427L180 789L201 776L441 1028H798L1052 776V450Z"/>
+  <path fill="#e8c367" d="M180 789L201 776L441 1028L427 1048Z"/>
+  <path fill="#f4d177" d="M1052 450L1073 440V789L1052 776Z"/>
+  <path fill="none" stroke="#fffcc1" stroke-width="3" stroke-opacity=".93"
+    d="M91 826V412L416 89H838L817 115H438L126 424V810L91 826M91 412L180 440L447 174H806M416 89L438 115L447 174M427 1048H815L1073 789V440"/>
+  <path fill="none" stroke="#ffdc76" stroke-width="2" stroke-opacity=".65"
+    d="M806 174L817 115L1126 424L1162 412M126 810L402 1112H839L1126 810M180 440V789L427 1048M806 174L1073 440"/>
+
+  <!-- Recessed emerald -->
+  <path fill="#00190f" d="M459 195H795L1052 450V776L798 1028H441L201 776V450Z"/>
+  <path fill="#00291a" d="M469 209H785L1040 456V774L793 1018H447L215 774V459Z"/>
+  <path fill="#1b704f" d="M469 209H785L767 253H488Z"/>
+  <path fill="#004d37" d="M785 209L1040 456L994 484L767 253Z"/>
+  <path fill="#003322" d="M447 1018L215 774L260 746L480 967Z"/>
+  <path fill="#045139" d="M215 774V459L260 484V746Z"/>
+  <path fill="url(#abt-reflection)" d="M215 459L469 209L488 253L260 484Z"/>
+  <path fill="url(#abt-emerald)" d="M488 253H767L994 484V746L770 967H480L260 746V484Z"/>
+  <path fill="#2d9667" fill-opacity=".1" d="M260 484L488 253H767L488 470L260 746Z"/>
+  <path fill="none" stroke="#8dd39f" stroke-width="2" stroke-opacity=".34"
+    d="M215 459L469 209L488 253L260 484Z M488 253H767"/>
+
+  <!-- Relief shadow -->
+  <path fill="#00160d" opacity=".54"
+    d="M379 330H874L910 368V872L875 907H683L655 879V781L670 750H767V468H488V750H577L600 780V891L584 907H394L345 863V368Z"/>
+  <path fill="#00160d" opacity=".72" d="M518 496H737L759 523V725L745 739H529L502 714V516Z"/>
+
+  <!-- Raised arch -->
+  <path fill="url(#abt-bevel)" stroke="#211a09" stroke-width="5" stroke-linejoin="round"
+    d="M389 345H865L891 373V863L869 885H674L671 882V768L674 766H786V446H466V766H577L580 769V881L576 885H384L362 863V373Z"/>
+  <path fill="url(#abt-light)" d="M362 373L389 345H865L855 365H400L384 384V854L362 863Z"/>
+  <path fill="#e7d298" d="M865 345L891 373L869 383L855 365Z"/>
+  <path fill="#ad945a" d="M891 373V863L869 854V383Z"/>
+  <path fill="#907a48" d="M445 425H807L786 446H466Z"/>
+  <path fill="#ae9659" d="M445 425L466 446V766L445 787Z"/>
+  <path fill="url(#abt-light)" d="M807 425V787H693V865L671 882V768L674 766H786V446Z"/>
+  <path fill="#fff4b8" d="M445 787L466 766H577L559 787Z"/>
+  <path fill="#aa9156" d="M559 787L580 769V881L576 885L559 864Z"/>
+  <path fill="#b79e62" d="M362 863L384 854L396 864L384 885Z"/>
+  <path fill="url(#abt-face)" d="M400 365H855L869 383V854L857 864H693V787H807V425H445V787H559V864H396L384 854V384Z"/>
+  <path fill="none" stroke="#fffde0" stroke-width="3" stroke-linejoin="round"
+    d="M362 373L384 384L400 365H855L865 345M389 345L400 365M384 384V854L362 863M445 787V425H807V787H693L671 768M693 787V864L671 882M445 787H559L577 766M693 864H857M396 864H559"/>
+
+  <!-- Central square -->
+  <path fill="url(#abt-bevel)" stroke="#211a09" stroke-width="5" d="M522 499H731L738 506V709L732 715H520L515 710V506Z"/>
+  <path fill="url(#abt-light)" d="M515 506L522 499H731L738 506L716 520H537V694L515 710Z"/>
+  <path fill="#ad955b" d="M738 506V709L716 694V520Z"/>
+  <path fill="url(#abt-face)" d="M537 520H716V694H537Z"/>
+  <path fill="none" stroke="#fffde0" stroke-width="3" d="M522 499L537 520H716L733 503M537 520V694H716M537 694L515 710"/>
+</svg>

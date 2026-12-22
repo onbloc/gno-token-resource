@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="-21 -21 1296 1296">
+  <title>MSM — Moonsilver Mark</title>
+  <defs>
+    <linearGradient id="msm-edge" x2=".65" y2="1">
+      <stop stop-color="#697eaf"/>
+      <stop offset=".59" stop-color="#435783"/>
+      <stop offset="1" stop-color="#1c294b"/>
+    </linearGradient>
+    <linearGradient id="msm-silver" x2="1" y2=".36">
+      <stop stop-color="#d7e1f6"/>
+      <stop offset=".25" stop-color="#fff"/>
+      <stop offset=".6" stop-color="#e6eeff"/>
+      <stop offset="1" stop-color="#b4c1df"/>
+    </linearGradient>
+    <linearGradient id="msm-rim" x2=".88" y2=".65">
+      <stop stop-color="#b9c6e5"/>
+      <stop offset=".46" stop-color="#8f9fc4"/>
+      <stop offset=".84" stop-color="#58698e"/>
+      <stop offset="1" stop-color="#3c4b6a"/>
+    </linearGradient>
+    <linearGradient id="msm-reflection" x2=".15" y2="1">
+      <stop stop-color="#d8e2f8"/>
+      <stop offset=".21" stop-color="#fff"/>
+      <stop offset=".46" stop-color="#c4cde6"/>
+      <stop offset="1" stop-color="#a9b7d7"/>
+    </linearGradient>
+    <linearGradient id="msm-sapphire" x2=".84" y2="1">
+      <stop stop-color="#002a9d"/>
+      <stop offset=".53" stop-color="#011f80"/>
+      <stop offset="1" stop-color="#001769"/>
+    </linearGradient>
+    <linearGradient id="msm-flash" x2=".94" y2=".27">
+      <stop stop-color="#246bfa"/>
+      <stop offset="1" stop-color="#0a4bdb"/>
+    </linearGradient>
+    <linearGradient id="msm-moon" x1=".42" y1="0" x2=".62" y2="1">
+      <stop stop-color="#7484aa"/>
+      <stop offset=".34" stop-color="#b7c2dc"/>
+      <stop offset=".82" stop-color="#e7edfb"/>
+      <stop offset="1" stop-color="#fff"/>
+    </linearGradient>
+    <linearGradient id="msm-cut" x2=".95" y2=".36">
+      <stop stop-color="#a0abc7"/>
+      <stop offset=".55" stop-color="#909ebb"/>
+      <stop offset="1" stop-color="#c4cde3"/>
+    </linearGradient>
+    <linearGradient id="msm-star" x1=".12" y1=".19" x2=".65" y2=".91">
+      <stop stop-color="#b2bdd8"/>
+      <stop offset=".72" stop-color="#f5f9ff"/>
+      <stop offset="1" stop-color="#fff"/>
+    </linearGradient>
+    <linearGradient id="msm-ray" x1=".23" y1=".52" x2="1" y2=".18">
+      <stop stop-color="#7382a5"/>
+      <stop offset=".52" stop-color="#8d9aba"/>
+      <stop offset="1" stop-color="#e7ecfa"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Silver setting -->
+  <path fill="url(#msm-edge)" d="M402 62H852L1190 405V850L858 1179H390L62 850V405Z"/>
+  <path fill="url(#msm-rim)" d="M407 73H847L1179 408V846L857 1168H390L73 847V406Z"/>
+  <path fill="url(#msm-reflection)" d="M407 73H847L819 118H435L125 429V821L73 847V406Z"/>
+  <path fill="#bdc7e0" d="M73 406L125 429V821L73 847Z"/>
+  <path fill="url(#msm-star)" d="M407 73H847L819 118H435Z"/>
+  <path fill="#b5c1dc" d="M847 73L1179 408L1127 428L819 118Z"/>
+  <path fill="#7989ad" d="M1179 408V846L1127 820V428Z"/>
+  <path fill="#586991" d="M1179 846L857 1168L836 1110L1127 820Z"/>
+  <path fill="#38486a" d="M857 1168H390L414 1110H836Z"/>
+  <path fill="#607098" d="M390 1168L73 847L125 821L414 1110Z"/>
+  <path fill="url(#msm-rim)" d="M435 117H819L1127 428V820L836 1110H414L125 821V429Z"/>
+  <path fill="#a3afcc" d="M435 117H819L803 163H450Z"/>
+  <path fill="#6b7ba1" d="M819 117L1127 428L1084 448L803 163Z"/>
+  <path fill="#b4c0df" d="M1127 428V820L1084 801V448Z"/>
+  <path fill="url(#msm-silver)" d="M1127 820L836 1110H414L125 821L169 801L434 1070H816L1084 801Z"/>
+  <path fill="#8999bd" d="M125 429L169 448V801L125 821Z"/>
+  <path fill="none" stroke="#fff" stroke-width="3" stroke-opacity=".86"
+    d="M73 847V406L407 73H847L819 117H435L125 429L73 406M407 73L435 117M125 821L414 1110H836L1127 820V428L819 117"/>
+  <path fill="none" stroke="#f2f6ff" stroke-width="2" stroke-opacity=".56"
+    d="M414 1110L434 1070M836 1110L816 1070M169 448L450 163H803L1084 448V801L816 1070H434L169 801"/>
+
+  <!-- Recessed sapphire -->
+  <path fill="#001048" d="M450 163H803L1084 448V801L816 1070H434L169 801V448Z"/>
+  <path fill="#001762" d="M460 183H794L1062 452V799L808 1055H441L190 800V452Z"/>
+  <path fill="url(#msm-flash)" d="M460 183H794L771 232H482Z"/>
+  <path fill="#0658e5" d="M190 452L460 183L482 232L235 472Z"/>
+  <path fill="#00238a" d="M794 183L1062 452L1018 472L771 232Z"/>
+  <path fill="#001154" d="M1062 799L808 1055H441L467 1008H784L1018 777Z"/>
+  <path fill="#001e76" d="M190 800V452L235 472V778Z"/>
+  <path fill="url(#msm-sapphire)" d="M482 231H772L1018 472V777L784 1008H467L235 778V472Z"/>
+  <path fill="none" stroke="#3c82ff" stroke-width="2" stroke-opacity=".55" d="M190 452L460 183H794M460 183L482 231H772"/>
+
+  <!-- Crescent, from the shadow to the polished face -->
+  <path fill="#000a32" opacity=".44"
+    d="M425 390C286 487 241 650 333 806Q368 873 478 952H771Q879 876 924 798C1009 652 956 484 829 391C915 624 798 789 625 789C445 789 346 605 425 422Z"/>
+  <path fill="#596b90" d="M297 672Q310 743 345 795Q404 874 482 928H767Q847 870 904 794Q941 730 952 671L892 694L726 822H525L349 686Z"/>
+  <path fill="url(#msm-cut)" d="M425 390C316 473 281 573 297 672Q316 736 351 786Q413 852 488 908H762Q838 853 898 786Q934 730 952 671C962 562 921 466 829 391C883 504 899 585 839 690L716 817H527L409 693C351 597 365 500 425 390Z"/>
+  <path fill="url(#msm-star)" d="M425 390C316 473 281 573 297 672L347 634C335 536 369 460 425 390Z"/>
+  <path fill="#b4c0dc" d="M829 391C921 466 962 562 952 671L902 634C912 533 879 454 829 391Z"/>
+  <path fill="#bdc8df" d="M297 672L347 634L396 738L351 786Q316 736 297 672Z"/>
+  <path fill="#a3afcb" d="M952 671L902 634L852 738L898 786Q934 730 952 671Z"/>
+  <path fill="#9faac5" d="M488 908L522 844H728L762 908Z"/>
+  <path fill="url(#msm-moon)"
+    d="M425 390C369 460 335 536 347 634Q363 688 396 738Q455 797 522 844H728Q799 794 852 738Q885 685 902 634C912 533 879 454 829 391C861 466 878 534 849 613C814 707 715 775 625 775C524 775 427 697 396 609C372 540 391 463 425 390Z"/>
+  <path fill="none" stroke="#f9fbff" stroke-width="3" stroke-opacity=".86"
+    d="M297 672C281 573 316 473 425 390C369 460 335 536 347 634Q363 688 396 738Q455 797 522 844H728Q799 794 852 738Q885 685 902 634C912 533 879 454 829 391C861 466 878 534 849 613C814 707 715 775 625 775C524 775 427 697 396 609C372 540 391 463 425 390"/>
+
+  <!-- Four-point star -->
+  <path fill="#000b35" opacity=".56" d="M447 507L456 532C582 588 575 590 628 738C680 593 673 590 799 532L806 507Z"/>
+  <path fill="url(#msm-star)" d="M627 298C578 439 591 438 447 507C582 560 575 559 628 708C680 561 673 559 806 507C665 440 677 443 627 298Z"/>
+  <path fill="url(#msm-moon)" d="M627 298C677 443 665 440 806 507L684 504L628 446Z"/>
+  <path fill="url(#msm-ray)" d="M447 507C582 560 575 559 628 708V564L572 504Z"/>
+  <path fill="#8392b1" d="M806 507C673 559 680 561 628 708V564L684 504Z"/>
+  <path fill="#d1d9ed" d="M628 446L684 504L628 564L572 504Z"/>
+  <path fill="none" stroke="#fff" stroke-width="2.5" stroke-opacity=".78"
+    d="M447 507L572 504L628 446L627 298M572 504L628 564V704M628 446L684 504L806 507"/>
+</svg>
