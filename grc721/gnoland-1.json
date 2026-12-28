@@ -22,5 +22,17 @@
     "discord_url": "",
     "docs_url": "",
     "image": "/grc721/images/gno_land_r_g1t2kg2vtr3fukg43eujkn6x53gfdyakhngt4sfd_gnofly_nfts_planes.svg"
+  },
+  {
+    "name": "Akkadia Beta Equipment",
+    "pkg_path": "gno.land/r/akkadia/beta/v1/equipment",
+    "symbol": "AEQP",
+    "chain_id": "gnoland-1",
+    "description": "Akkadia Beta Equipment (AEQP) is a collection of weapons, armor, and tools for Akkadia, a voxel sandbox game on Gno.land. Each NFT represents an individual piece of equipment that players can use in the game.",
+    "website_url": "https://akkadia.land",
+    "twitter_url": "https://x.com/_akkadia",
+    "discord_url": "",
+    "docs_url": "https://docs.akkadia.land/en/",
+    "image": "/grc721/images/gno_land_r_akkadia_beta_v1_equipment.svg"
   }
 ]

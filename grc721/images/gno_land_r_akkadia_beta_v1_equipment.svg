@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Akkadia Beta Equipment</title>
+<defs>
+<linearGradient id="a" x2=".85" y2=".4">
+<stop stop-color="#fa2"/><stop offset=".53" stop-color="#ffda68"/><stop offset="1" stop-color="#f7a021"/>
+</linearGradient>
+<linearGradient id="b" x2="0" y2="1">
+<stop stop-color="#a43"/><stop offset=".26" stop-color="#ffad73"/><stop offset=".75" stop-color="#ffb67e"/><stop offset="1" stop-color="#ffa669"/>
+</linearGradient>
+<linearGradient id="c" x2=".3" y2="1">
+<stop stop-color="#007c80"/><stop offset="1" stop-color="#00252c"/>
+</linearGradient>
+</defs>
+<path fill="#ffde98" d="M0 0H256V256H0Z"/>
+<path fill="#10101c" d="M10 256l21-58 73-17 126 27 18 48Z"/>
+<path fill="url(#c)" d="M79 256l-12-63 37-5 20 5 3 24 49 7-2-26 16 3 13 55M10 222l16-34 36 2 17 6-11 39-25-1M190 205l27-4 15 5 15 33-24 11Z"/>
+<path fill="#008087" d="M111 208l17 2 3 46h-16M37 189l26 1-10 20-25-1Z"/>
+<path fill="#713300" d="M2 235l46-7 35 16-4 10-38-13-25-1-6 14ZM197 210l22 45-6 1Z"/>
+<path fill="url(#a)" d="M2 236l7-16 38 2 21 8 10-36 15 6-14 51-37-14M198 210l18-2 12 34 19-6 5 15-7 5h-30M126 209l50 6 1 10-49-6M132 256v-10h23l-2-20 9 1 2 20 18 2v7M143 235h6v6h-6M167 237h5v6h-5Z"/>
+<path fill="#ec9513" d="M73 214l15 5-9 32-15-6M209 228l12-4 8 25-11 4Z"/>
+<path fill="#fff6b4" d="M149 241h19v15h-18M2 236l6-17 39 2 20 8 11-35-10 38-22-9-36-2M198 210l33-5 2 2Z"/>
+<path fill="#cffff9" d="M11 220l15-32 36 1 15 6-15-4-15 31 13-31-33-2Z"/>
+<path fill="#50f9f3" d="M155 247h9v9h-9Z"/>
+<path fill="#119297" d="M97 208l15 1-14 1 1 46M112 209l15 1-14 1 2 45M128 219l65 7-65-5Z"/>
+<path fill="#291006" d="M50 85H217v95l-16 4v12l-43 4-80-8-28-5Z"/>
+<path fill="#773112" d="M60 89h128v101l-104 4-24-7Z"/>
+<path fill="url(#b)" d="M60 86l121-2v102l-121 1Z"/>
+<path fill="#50210e" d="M52 86h132v31l-15-1-1-26-39 2-4 15-31-2v-3l-24-1v16H52M76 110l23-2v8l-23 1M139 107l25 1v7l-25-1Z"/>
+<path fill="#fff8f4" d="M69 122h34v28H69M136 121h37v28h-37Z"/>
+<path fill="#a65429" d="M68 129v-7q17-2 35 0l-34 1M136 128v-7q20-2 37 0l-36 1Z"/>
+<path fill="#401907" d="M79 122h24v28H79M138 121h26v28h-26Z"/>
+<path fill="#190905" d="M84 122h18v20H84M143 121h17v21h-17Z"/>
+<path fill="#fff" d="M89 125h7v7h-7M143 125h7v6h-7Z"/>
+<path fill="none" stroke="#70260c" stroke-width="3" stroke-linecap="round" d="M107 163q13 8 27 0"/>
+<path fill="#002931" d="M35 85l2-34 11-1 1-16 20-1 1-16 111-4 24 17v7l21 15 2 81-3 3v24l-8 2-5-5v-9l-8-2-1-60Z"/>
+<path fill="url(#c)" d="M36 82l1-31 12-1 1-16 19-1 1-16 112-4v19l17 1 1 15 6 4v35Z"/>
+<path fill="#00363e" d="M37 51l28-2v25H37M49 35l20-2v17H49M92 16l63-2v19H92M171 48l29 1v24h-29M205 79l23 13v21l-23-13Z"/>
+<path fill="#18a6af" d="M37 51l163-4 28 20-28-18-163 4M49 34l150-2v1L49 36M70 17l111-4 24 17-24-15-111 4Z"/>
+<path fill="#28f6ff" d="M213 85l5 3v19l-5-3Z"/>
+<path fill="#005359" d="M206 122l8 5v20l-8-3M219 131l6 3v25l-6-2M216 61l12 7v23l-12-7Z"/>
+<path fill="#883f04" d="M34 96l1-14 11-10 151-2 10 10-1 93-9 1-9-5V90H58v84l-9 6-11-4V99Z"/>
+<path fill="url(#a)" d="M38 95l18-5v82l-10-1-8 5M189 89h16l1 84-6-5h-11Z"/>
+<path fill="#b56407" opacity=".6" d="M38 94l9-3v80l-9 5M200 90h6v83l-6-5Z"/>
+<path fill="#ffb02a" d="M47 150h9v21h-9M189 149h11v19h-11Z"/>
+<path fill="#fff2a6" d="M46 93h1v77l9 2-10-1-8 5 8-6M189 90l1 77h9l1-77 1 78 5 5-6-4h-11Z"/>
+<path fill="#da8514" d="M34 96V81l12-9 151-2 10 10v14l-10-9-151 1Z"/>
+<path fill="url(#a)" d="M46 72l151-2v15L46 86Z"/>
+<path fill="#003239" d="M98 38h49v47H98Z"/>
+<path fill="#622e03" d="M91 88l1-56 61-2 2 2-1 56h-25V72h11V45h-34v27h10v16M115 52h16v15h-16Z"/>
+<path fill="url(#a)" d="M91 85l1-54 61-1v55h-24V72h12V42h-38v30h12v13M115 51h15v14h-15Z"/>
+<path fill="#fff5b2" d="M34 96V81l12-9 45-2v1l-44 3-1 12-1-11-10 7M154 70h44l9 10-10-9v13l-1-12M91 85l1-54 61-1-60 3M103 72V43l1 28 11 1-1 13-1-12M129 72l11-1 1-28v30M115 65V51h15l-14 1Z"/>
+</svg>
